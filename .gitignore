@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+*.db
+*.sqlite3
+
+# --- Node.js ---
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+backend/stockmind.db
+frontend/dist/
+frontend/node_modules/
+backend/venv/
