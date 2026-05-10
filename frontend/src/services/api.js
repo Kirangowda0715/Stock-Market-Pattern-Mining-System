@@ -1,7 +1,6 @@
-import axios from 'react'; // Ignore this, actually importing axios properly below
-import axiosInstance from 'axios';
+import axios from 'axios';
 
-const api = axiosInstance.create({
+const api = axios.create({
   baseURL: 'http://localhost:8000',
   headers: {
     'Content-Type': 'application/json',
